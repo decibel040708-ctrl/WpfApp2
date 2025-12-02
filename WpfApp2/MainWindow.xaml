@@ -26,7 +26,7 @@
                 </StackPanel>
                 <StackPanel>
                     <Label Content="3. Кто является автором романа «Война и мир»?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_3_1" Content="Достоевский₂" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_3_1" Content="Достоевский" FontSize="18"/>
                     <RadioButton x:Name="radiobatton_3_2" Content="Толстой" FontSize="18"/>
                     <RadioButton x:Name="radiobatton_3_3" Content="Чехов" FontSize="18"/>
                     <RadioButton x:Name="radiobatton_3_4" Content="Пушкин" FontSize="18"/>
