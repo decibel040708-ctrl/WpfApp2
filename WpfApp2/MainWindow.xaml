@@ -1,0 +1,124 @@
+﻿<Window x:Class="WpfApp1.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Тестик" Height="471" Width="800">
+    <Grid>
+        <ScrollViewer>
+
+            <StackPanel>
+                <StackPanel>
+                    <Label Content="1. Какой город является столицей Франции?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_1_1" Content="Берлин" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_1_2" Content="Рим" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_1_3" Content="Париж" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_1_4" Content="Мадрид" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="2. Какова химическая формула воды?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_2_1" Content="CO₂" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_2_2" Content="O₂" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_2_3" Content="H₂O" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_2_4" Content="NaCl" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="3. Кто является автором романа «Война и мир»?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_3_1" Content="Достоевский₂" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_3_2" Content="Толстой" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_3_3" Content="Чехов" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_3_4" Content="Пушкин" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="4. Какое животное называют «королем джунглей»?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_4_1" Content="Тигр" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_4_2" Content="Лев" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_4_3" Content="Медведь" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_4_4" Content="Слон" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="5. Сколько планет в нашей Солнечной системе?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_5_1" Content="10" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_5_2" Content="9" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_5_3" Content="7" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_5_4" Content="8" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="6. Какой океан самый большой на Земле?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_6_1" Content="Атлантический" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_6_2" Content="Индийский" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_6_3" Content="Северный Ледовитый" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_6_4" Content="Тихий" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="7. Какого цвета спелый банан?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_7_1" Content="Зеленый" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_7_2" Content="Желтый" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_7_3" Content="Красный" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_7_4" Content="Синий" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="8. Какой газ поглощают растения для фотосинтеза?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_8_1" Content="Кислород" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_8_2" Content="Углекислый газ" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_8_3" Content="Азот" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_8_4" Content="Водород" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="9. Какая гора самая высокая в мире?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_9_1" Content="Килиманджаро" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_9_2" Content="Эверест" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_9_3" Content="К2" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_9_4" Content="Фудзияма" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="10. Что потеряла Золушка на балу?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_10_1" Content="Корона" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_10_2" Content="Туфелька" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_10_3" Content="Перчатка" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_10_4" Content="Ожерелье" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="11. С каким конфликтом связан 1914 год?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_11_1" Content="Крымская" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_11_2" Content="Холодная" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_11_3" Content="Первая мировая" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_11_4" Content="Вторая мировая" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="12. Точка замерзания воды по Цельсию?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_12_1" Content="100°C" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_12_2" Content="10°C" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_12_3" Content="0°C" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_12_4" Content="-10°C" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="13. Денежная единица Японии?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_13_1" Content="Вон" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_13_2" Content="Юань" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_13_3" Content="Доллар" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_13_4" Content="Иена" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="14. Континент Бразилии?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_14_1" Content="Северная Америка" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_14_2" Content="Европа" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_14_3" Content="Африка" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_14_4" Content="Южная Америка" FontSize="18"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="15. Источник энергии Солнца?" FontSize="20"/>
+                    <RadioButton x:Name="radiobatton_15_1" Content="Ядерная" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_15_2" Content="Ветровая" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_15_3" Content="Геотермальная" FontSize="18"/>
+                    <RadioButton x:Name="radiobatton_15_4" Content="Химическая" FontSize="18"/>
+                </StackPanel>
+                <Label/>
+                <Button Content="Завершить и проверить тест" Click="Button_Click_1" FontSize="20" Height="30"/>
+                <Label/>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>
