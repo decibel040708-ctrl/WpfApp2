@@ -24,7 +24,7 @@ namespace WpfApp1
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
             int count = 0;
-
+            
             if (radiobatton_1_3.IsChecked == true) count += 1;
             if (radiobatton_2_3.IsChecked == true) count += 1;
             if (radiobatton_3_2.IsChecked == true) count += 1;
@@ -35,11 +35,14 @@ namespace WpfApp1
             if (radiobatton_8_2.IsChecked == true) count += 1;
             if (radiobatton_9_2.IsChecked == true) count += 1;
             if (radiobatton_10_2.IsChecked == true) count += 1;
-            if (radiobatton_11_3.IsChecked == true) count += 1;
-            if (radiobatton_12_3.IsChecked == true) count += 1;
-            if (radiobatton_13_4.IsChecked == true) count += 1;
-            if (radiobatton_14_4.IsChecked == true) count += 1;
-            if (radiobatton_15_1.IsChecked == true) count += 1;
+
+
+            if (combobox_11.SelectedIndex == 3) count += 1;
+            if (combobox_12.SelectedIndex == 3) count += 1;
+            if (combobox_13.SelectedIndex == 4) count += 1;
+            if (combobox_14.SelectedIndex == 4) count += 1;
+            if (combobox_15.SelectedIndex == 1) count += 1;
+
 
             if (count == 15)
             {

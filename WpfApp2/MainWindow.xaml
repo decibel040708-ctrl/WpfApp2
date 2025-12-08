@@ -82,38 +82,53 @@
                 </StackPanel>
                 <StackPanel>
                     <Label Content="11. С каким конфликтом связан 1914 год?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_11_1" Content="Крымская" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_11_2" Content="Холодная" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_11_3" Content="Первая мировая" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_11_4" Content="Вторая мировая" FontSize="18"/>
+                    <ComboBox x:Name="combobox_11" SelectedIndex="0">
+                        <ComboBoxItem>Выберите правильный вариант ответа</ComboBoxItem>
+                        <ComboBoxItem>Крымская</ComboBoxItem>
+                        <ComboBoxItem>Холодная</ComboBoxItem>
+                        <ComboBoxItem>Первая мировая</ComboBoxItem>
+                        <ComboBoxItem>Вторая мировая</ComboBoxItem>
+                    </ComboBox>
                 </StackPanel>
                 <StackPanel>
                     <Label Content="12. Точка замерзания воды по Цельсию?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_12_1" Content="100°C" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_12_2" Content="10°C" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_12_3" Content="0°C" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_12_4" Content="-10°C" FontSize="18"/>
+                    <ComboBox x:Name="combobox_12" SelectedIndex="0">
+                        <ComboBoxItem>Выберите правильный вариант ответа</ComboBoxItem>
+                        <ComboBoxItem>100°C</ComboBoxItem>
+                        <ComboBoxItem>10°C</ComboBoxItem>
+                        <ComboBoxItem>0°C</ComboBoxItem>
+                        <ComboBoxItem>-10°C</ComboBoxItem>
+                    </ComboBox>
                 </StackPanel>
                 <StackPanel>
                     <Label Content="13. Денежная единица Японии?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_13_1" Content="Вон" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_13_2" Content="Юань" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_13_3" Content="Доллар" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_13_4" Content="Иена" FontSize="18"/>
+                    <ComboBox x:Name="combobox_13" SelectedIndex="0">
+                        <ComboBoxItem>Выберите правильный вариант ответа</ComboBoxItem>
+                        <ComboBoxItem>Вон</ComboBoxItem>
+                        <ComboBoxItem>Юань</ComboBoxItem>
+                        <ComboBoxItem>Доллар</ComboBoxItem>
+                        <ComboBoxItem>Иена</ComboBoxItem>
+                    </ComboBox>
                 </StackPanel>
                 <StackPanel>
                     <Label Content="14. Континент Бразилии?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_14_1" Content="Северная Америка" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_14_2" Content="Европа" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_14_3" Content="Африка" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_14_4" Content="Южная Америка" FontSize="18"/>
+                    <ComboBox x:Name="combobox_14" SelectedIndex="0">
+                        <ComboBoxItem>Выберите правильный вариант ответа</ComboBoxItem>
+                        <ComboBoxItem>Северная Америка</ComboBoxItem>
+                        <ComboBoxItem>Европа</ComboBoxItem>
+                        <ComboBoxItem>Африка</ComboBoxItem>
+                        <ComboBoxItem>Южная Америка</ComboBoxItem>
+                    </ComboBox>
                 </StackPanel>
                 <StackPanel>
                     <Label Content="15. Источник энергии Солнца?" FontSize="20"/>
-                    <RadioButton x:Name="radiobatton_15_1" Content="Ядерная" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_15_2" Content="Ветровая" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_15_3" Content="Геотермальная" FontSize="18"/>
-                    <RadioButton x:Name="radiobatton_15_4" Content="Химическая" FontSize="18"/>
+                    <ComboBox x:Name="combobox_15" SelectedIndex="0">
+                        <ComboBoxItem>Выберите правильный вариант ответа</ComboBoxItem>
+                        <ComboBoxItem>Ядерная</ComboBoxItem>
+                        <ComboBoxItem>Ветровая</ComboBoxItem>
+                        <ComboBoxItem>Геотермальная</ComboBoxItem>
+                        <ComboBoxItem>Химическая</ComboBoxItem>
+                    </ComboBox>
                 </StackPanel>
                 <Label/>
                 <Button Content="Завершить и проверить тест" Click="Button_Click_1" FontSize="20" Height="30"/>
